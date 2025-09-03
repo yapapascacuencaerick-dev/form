@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema Académico - UNFV</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="barra-superior"></div>
+
+    <div class="logos-container">
+        <img src="logo_unfv.png" alt="Logo UNFV" class="logo-unfv">
+        <img src="logo_eupg.png" alt="Logo EUPG" class="logo-eupg">
+    </div>
+
+    <div class="login-container">
+        <h2>Escuela Universitaria de Posgrado</h2>
+        <h3>Sistema académico</h3>
+
+        <form onsubmit="return validarLogin(event)">
+            <label for="usuario">Código de alumno</label>
+            <input type="text" id="usuario" name="usuario" placeholder="Código de alumno">
+
+            <label for="clave">Clave</label>
+            <input type="password" id="clave" name="clave" placeholder="Clave">
+
+            <p id="error" class="error-text"></p>
+
+            <button type="submit">Ingresar</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="script1.js"></script>
+    <script src="david.js"></script>
+    <script src="travezaño.js"></script>
+</body>
+</html>
